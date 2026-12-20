@@ -1,6 +1,6 @@
 # Journal IA — Projet 1
 
-| Date | Étape | Ce que l'IA a fait | Ce que j'ai vérifié ou corrigé |
+| Date | Étape | Ce que l'IA a fait | Ce que j'ai vérifié et corrigé |
 |---|---|---|---|
 | 16/12/2026 | Cadrage | Claude a comparé 4 jeux de données (AdventureWorks, dunnhumby, M5, Olist) et recommandé AdventureWorks pour ses coûts, remises et historiques de prix réels | J'ai validé le choix : données plus riches qu'Online Retail II, sans coûts inventés |
 | 18/12/2026 | 0-1 | Claude m'a guidé pour l'installation, Git et le script d'extraction | Corrigé : venv absent, .gitignore mal placé, identifiants GitHub. Vérifié : 16 tables extraites, 121 317 lignes de commande |
