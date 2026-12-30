@@ -11,4 +11,4 @@ SELECT
     weekofyear(d)                            AS iso_week,
     isodow(d)                                AS day_of_week,
     isodow(d) >= 6                           AS is_weekend
-FROM generate_series(DATE '2011-01-01', DATE '2014-12-31', INTERVAL 1 DAY) AS t(d);
+FROM generate_series(DATE '2011-01-01', DATE '2026-12-31', INTERVAL 1 DAY) AS t(d);

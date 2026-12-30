@@ -26,7 +26,7 @@ with_price AS (
 )
 SELECT
     ROW_NUMBER() OVER (ORDER BY v.product_id, v.valid_from)   AS product_key,
-    v.product_id, p.product_number, p.product_name, p.color, p.size,
+    v.product_id, p.product_number, p.product_name,     split_part(p.product_name, ',', 1) AS model_name, p.color, p.size,
     p.subcategory, p.category,
     COALESCE(v.standard_cost, p.standard_cost_current)        AS standard_cost,
     COALESCE(v.list_price, p.list_price_current)              AS list_price,
